@@ -1,0 +1,50 @@
+{
+  "name": "docusaurus-plugin-onlinecompiler",
+  "version": "0.1.0",
+  "description": "Runnable, interactive code blocks for Docusaurus: readers edit and run your code examples in Python, JavaScript, C++, Java, Go, SQL and 46 languages, right in the docs. A live code playground powered by OnlineCompiler.io.",
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "docusaurus-v3",
+    "runnable code",
+    "interactive code examples",
+    "live code",
+    "live code editor",
+    "code playground",
+    "run code",
+    "code runner",
+    "online compiler",
+    "code editor",
+    "documentation",
+    "mdx",
+    "python",
+    "javascript",
+    "cpp",
+    "java",
+    "onlinecompiler"
+  ],
+  "homepage": "https://onlinecompiler.io/guides/add-runnable-code-examples-to-docusaurus",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onlinecompiler-io/docusaurus-plugin-onlinecompiler.git"
+  },
+  "bugs": "https://github.com/onlinecompiler-io/docusaurus-plugin-onlinecompiler/issues",
+  "license": "MIT",
+  "author": "OnlineCompiler.io (https://onlinecompiler.io)",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": "^3.0.0",
+    "@docusaurus/theme-common": "^3.0.0",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "engines": {
+    "node": ">=18.0"
+  }
+}
