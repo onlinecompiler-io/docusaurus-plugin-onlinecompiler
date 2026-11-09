@@ -33,6 +33,6 @@ jobs:
         working-directory: test/fixture
         run: |
           npm install --no-audit --no-fund
-          npm install --no-audit --no-fund "$RUNNER_TEMP"/docusaurus-plugin-onlinecompiler-*.tgz
+          npm install --no-audit --no-fund --no-save "$RUNNER_TEMP"/docusaurus-plugin-onlinecompiler-*.tgz
           npm run build
       - run: node test/check-build.js

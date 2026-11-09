@@ -7,7 +7,6 @@
   "dependencies": {
     "@docusaurus/core": "^3.10.0",
     "@docusaurus/preset-classic": "^3.10.0",
-    "docusaurus-plugin-onlinecompiler": "file:../../../../../../../tmp/docusaurus-plugin-onlinecompiler-0.1.0.tgz",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   }
