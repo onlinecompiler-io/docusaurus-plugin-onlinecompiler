@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const html = fs.readFileSync(path.join(__dirname, 'fixture/build/index.html'), 'utf8');
-const runners = [...html.matchAll(/<div class="runcode onlinecompiler-runner"([^>]*)><pre>([\s\S]*?)<\/pre><\/div>/g)];
+const runners = [...html.matchAll(/<div class="runcode onlinecompiler-runner"([^>]*)><pre>([\s\S]*?)<\/pre><a data-credit="" href="https:\/\/onlinecompiler\.io\/">Runs on OnlineCompiler\.io<\/a><\/div>/g)];
 const attr = (attrs, name) => (new RegExp(`${name}="?([^" >]+)`).exec(attrs) || [])[1];
 const ENTITIES = { lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'", amp: '&' };
 const text = (html) => html.replace(/&(lt|gt|quot|#39|#x27|amp);/g, (_, name) => ENTITIES[name]).replace(/^\n/, '');

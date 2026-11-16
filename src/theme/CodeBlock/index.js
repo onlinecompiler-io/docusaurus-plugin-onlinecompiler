@@ -47,6 +47,9 @@ function Runner({ options, lang, code }) {
       style: { marginBottom: 'var(--ifm-leading)' },
     },
     React.createElement('pre', null, code),
+    // The widget's credit line as a plain link in the page, so search engines see who runs the editor; the
+    // widget shows it in its footer (https://onlinecompiler.io/docs/widget, data-credit).
+    React.createElement('a', { 'data-credit': '', href: 'https://onlinecompiler.io/' }, 'Runs on OnlineCompiler.io'),
   );
 }
 
