@@ -5,11 +5,14 @@ const assert = require('node:assert');
 const { LANGUAGES, compilerFor } = require('../src/languages');
 
 test('every compiler OnlineCompiler.io runs is listed', () => {
-  assert.strictEqual(Object.keys(LANGUAGES).length, 48);
+  assert.strictEqual(Object.keys(LANGUAGES).length, 55);
 });
 
 test('short names, ids and aliases resolve to compiler ids', () => {
   assert.strictEqual(compilerFor('python'), 'python-3.14');
+  assert.strictEqual(compilerFor('python-3.15'), 'python-3.15');
+  assert.strictEqual(compilerFor('cpp23'), 'g++-15-cpp23');
+  assert.strictEqual(compilerFor('c++23'), 'g++-15-cpp23');
   assert.strictEqual(compilerFor('py'), 'python-3.14');
   assert.strictEqual(compilerFor('CPP'), 'g++-15');
   assert.strictEqual(compilerFor('c++'), 'g++-15');
