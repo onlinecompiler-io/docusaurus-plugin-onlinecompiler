@@ -1,6 +1,6 @@
 {
   "name": "docusaurus-plugin-onlinecompiler",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Runnable, interactive code blocks for Docusaurus: readers edit and run your code examples in Python, JavaScript, C++, Java, Go, SQL and 46 languages, right in the docs. A live code playground powered by OnlineCompiler.io.",
   "keywords": [
     "docusaurus",
